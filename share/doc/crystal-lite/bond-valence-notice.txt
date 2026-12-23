@@ -1,0 +1,35 @@
+# ACCUMULATED TABLE OF BOND VALENCE PARAMETERS
+
+Data_BOND_VALENCE_PARAMETERS_2011-06-01
+#***************************************************************
+# COPYRIGHT NOTICE
+# This table may be used and distributed without fee for
+# non-profit purposes providing
+# 1) that this copyright notice is included and
+# 2) no fee is charged for the table and
+# 3) details of any changes made in this list by anyone other than
+# the copyright owner are suitably noted in the _audit_update record
+# Please consult the copyright owner regarding any other uses.
+#
+# The copyright is owned by I. David Brown, Brockhouse Institute for
+# Materials Research, McMaster University, Hamilton, Ontario Canada.
+# idbrown@mcmaster.ca
+#
+#*****************************DISCLAIMER************************
+#
+# The values reported here are taken from the literature and
+# other sources and the author does not warrant their correctness
+# nor accept any responsibility for errors.  Users are advised to
+# consult the primary sources.
+#
+#***************************************************************
+
+_audit_update
+;
+Crystal Workbench 0.4.0, CW-BA85-O-v1
+The application provides sixteen numerical constant pairs for oxides
+attributed to reference a (Brown and Altermatt, 1985). The BVS tool uses
+its own data structure, valence defaults and cutoff. No other entries,
+parameter rankings or parameter CIF are distributed with the application.
+The sixteen R0 and B values are unchanged. No fee is charged for the data.
+;
