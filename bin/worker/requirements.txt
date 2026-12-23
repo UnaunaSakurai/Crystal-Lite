@@ -1,0 +1,12 @@
+numpy==2.2.6
+ase==3.26.0
+scipy==1.15.3
+h5py==3.16.0
+torch==2.5.1
+mace-torch==0.3.17
+e3nn==0.4.4
+torch-ema==0.3
+torchmetrics==1.6.3
+torch-geometric==2.6.1
+torch-runstats==0.2.0
+opt-einsum-fx==0.1.4

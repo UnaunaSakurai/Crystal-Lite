@@ -1,0 +1,3 @@
+# CPython 3.12 x64. Install torch from the CPU index first (docs/LT10.md).
+-r requirements.txt
+torch==2.5.1+cpu
