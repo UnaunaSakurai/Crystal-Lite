@@ -14,5 +14,8 @@
 ## 使用ライブラリ
 
 Crystal Lite is based in part on the work of the Qwt project (https://qwt.sourceforge.io/).
+This software utilizes MACE-MP-0 for interatomic potential calculations. If you use this tool in your research, please also cite the original MACE-MP-0 paper:
+
+- Batatia, I., et al. *"A foundation model for atomistic materials chemistry."* arXiv:2401.00096 (2024).
 
 同梱ライブラリのライセンス・権利通知は `share/doc/crystal-lite/` を参照してください。
